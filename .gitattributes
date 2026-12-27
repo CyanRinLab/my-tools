@@ -1,0 +1,4 @@
+* text=auto
+# Windows 批处理文件需要 CRLF 换行
+*.cmd text eol=crlf
+*.bat text eol=crlf
